@@ -1,5 +1,5 @@
 -- AI clients: they wait at a free home, ask questions about it and may take it when the answers and the price are right.
-local core, fail, notify = R.core, R.fail, R.notify
+local fail, notify = R.fail, R.notify
 local V = Config.Viewings
 
 local function pick(list) return list[math.random(#list)] end

@@ -32,6 +32,9 @@ See DOCS.md for details.
 Uses the shared webhook system of rsg-core, channel `realestate`. Set `set rsg_webhook_realestate "https://discord.com/api/webhooks/..."` (or the default `set rsg_webhook`) in server.cfg. Nothing is sent until a webhook is set.
 Logged: new agents (`Config.LogHire`), going off duty with clients and earnings (`Config.LogDuty`), homes sold and rented to players (`Config.LogDeals`) and, off by default, AI clients (`Config.LogViewings`).
 
+## 1.2.1: clean-up
+Unused code is gone. Nothing works differently.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

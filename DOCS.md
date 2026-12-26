@@ -53,6 +53,9 @@ The mansions of rsg-housing 1.3.0 are shown and sold like every other home.
 ## 1.2.0: commission limit
 An agent earns at most `Config.Commission.max` ($10,000) for one home, sold or rented. A sale reaches it from a price of $200,000. When the home is sold by its owner, the seller keeps the rest.
 
+## 1.2.1: clean-up
+Unused code is gone. Nothing works differently.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-realestate'
 author 'RexShack'
-version '1.2.0'
+version '1.2.1'
 repository 'https://github.com/Rexshack-FiveM/rsg-realestate'
 description 'RSG estate agent job for FiveM for GTA V Enhanced: show homes of rsg-housing to players and AI clients, agree a price and earn commission'
 shared_scripts { '@rsg-core/shared/locale.lua', '@rsg-core/shared/callback.lua', 'shared/config.lua' }

@@ -13,7 +13,7 @@ Duty ends when the agent logs out, is down or switches jobs. The company car is 
    For a home of the agency the buyer can also answer with a mortgage (rsg-housing 1.1.0), when the bank gives one. The agent's commission is the same.
 5. A home offered by its owner has a fixed price. The commission is then taken from the seller's money.
 
-Commission (`Config.Commission`): 5% of a sale, 50% of the first week's rent. It is always lower than what selling a home back costs, so two friends cannot earn money with each other.
+Commission (`Config.Commission`): 5% of a sale, 50% of the first week's rent, and never more than $10,000 for one home (`max`, 0 for no limit). It is always lower than what selling a home back costs, so two friends cannot earn money with each other.
 
 ## AI clients
 They come while the agent has no other client, for homes that are free and `Config.Viewings.Distance` metres away. The home is not really sold.
@@ -46,6 +46,12 @@ The office door and the parking space of the company car, where AI clients stand
 
 ## Discord log
 Channel `realestate`: `set rsg_webhook_realestate "..."`. Switches: `Config.LogHire`, `Config.LogDuty`, `Config.LogDeals`, `Config.LogViewings`.
+
+## 1.1.2: mansions
+The mansions of rsg-housing 1.3.0 are shown and sold like every other home.
+
+## 1.2.0: commission limit
+An agent earns at most `Config.Commission.max` ($10,000) for one home, sold or rented. A sale reaches it from a price of $200,000. When the home is sold by its owner, the seller keeps the rest.
 
 ## Support
 - https://buymeacoffee.com/rexshack

@@ -112,6 +112,7 @@
   "class_luxury": "Luxury apartment",
   "class_house": "House",
   "class_penthouse": "Penthouse",
+  "class_mansion": "Mansion",
   "client_ask_garage": "How many cars fit in the garage?",
   "client_ask_storage": "How much can I store here?",
   "client_ask_price": "What does this home cost?",

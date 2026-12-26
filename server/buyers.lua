@@ -187,6 +187,8 @@ local function deal(src, a, term)
     if not h or (h.status == 'listed') ~= a.listed or h.status == 'taken' or (a.listed and h.price ~= a.price) then return fail('err_taken') end
     local rate = a.deal == 'rent' and Config.Commission.rent or Config.Commission.sale
     local sum = math.floor(a.price * rate / 100)
+    local max = Config.Commission.max or 0
+    if max > 0 then sum = math.min(sum, math.floor(max)) end
     local ok, err = R.housing():Deal(src, a.home, term and 'mortgage' or a.deal, a.price, sum, term)
     if not ok then
         notify(agent, 'deal_failed', 'warn')

@@ -30,6 +30,7 @@ Config.PriceRange = { min = 90, max = 110 } -- percent of the normal price an ag
 Config.Commission = {
     sale = 5,              -- percent of the price; for a home sold by its owner this comes out of the seller's money
     rent = 50,             -- percent of the first week
+    max = 10000,           -- never more than this for one home, sold or rented (0 for no limit)
 }
 Config.PayTo = 'bank'      -- 'cash' or 'bank'
 

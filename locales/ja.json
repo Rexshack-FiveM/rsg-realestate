@@ -112,6 +112,7 @@
   "class_luxury": "高級アパート",
   "class_house": "一戸建て",
   "class_penthouse": "ペントハウス",
+  "class_mansion": "豪邸",
   "client_ask_garage": "ガレージには何台入りますか？",
   "client_ask_storage": "ここにはどれくらい収納できますか？",
   "client_ask_price": "この家はいくらですか？",

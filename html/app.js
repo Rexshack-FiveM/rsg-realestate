@@ -77,7 +77,8 @@ function dealBox(o, d) {
   const kind = listed ? 'buy' : S.kind
   const full = kind === 'rent' ? o.rent : o.price
   const price = listed ? o.price : Math.floor(full * S.percent / 100)
-  const fee = Math.floor(price * (kind === 'rent' ? d.commission.rent : d.commission.sale) / 100)
+  const share = Math.floor(price * (kind === 'rent' ? d.commission.rent : d.commission.sale) / 100)
+  const fee = d.commission.max > 0 ? Math.min(share, d.commission.max) : share
   const set = (props) => () => { Object.assign(S, props); draw() }
   if (!people.some((p) => p.id === S.person)) S.person = people[0]?.id ?? null
   return h('div', { class: 'deal' },
